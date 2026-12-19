@@ -4,7 +4,7 @@
 
 **Combat Ranks for Prince of Persia: Warrior Within** is a beta modification (`v0.2`) that introduces a *Devil May Cry*-inspired dynamic Style Rank system (`D` → `SSS`) for **Prince of Persia: Warrior Within** (OpenJade / Jade Studio).
 
-> Status: **Beta 0.1** (early release; player taunt / provocation is temporarily disabled in this build).
+> Status: **Beta 0.2** (early release; player taunt / provocation is temporarily disabled in this build).
 
 ---
 
