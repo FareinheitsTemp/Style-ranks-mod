@@ -18,8 +18,8 @@
 
 | Action | Keyboard | Gamepad |
 | --- | --- | --- |
-| Open **Style Records** menu (chapter stats) | `M` | `R3` |
-| Close **Style Records** menu | `ESC` or `M` | Pause or `R3` |
+| Open **Style Records** menu (chapter stats) | `H` | `R3` |
+| Close **Style Records** menu | `ESC` or `H` | Pause or `R3` |
 
 *(Available in any gameplay room outside dialogs, cutscenes, and the main menu.)*
 
@@ -75,4 +75,4 @@ The mod automatically tracks your performance across **3 story chapters** and pe
 3. **Finale** — final chapter after returning to the Prince.
 4. **Overall Average** — combined average score and rank across tracked chapters.
 
-After completing each chapter (once cutscenes/videos finish), an 8-second completion banner displays your average rank and score. You can open **Style Records** anytime in-game with `M` / `R3`.
+After completing each chapter (once cutscenes/videos finish), an 8-second completion banner displays your average rank and score. You can open **Style Records** anytime in-game with `H` / `R3`.
