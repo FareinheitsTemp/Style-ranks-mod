@@ -1,8 +1,8 @@
 [English](README.md) | [Українська](README.uk.md)
 
-# Fareinheits Style Ranks (v0.1 — Beta)
+# Fareinheits Style Ranks (v0.2 — Beta)
 
-**Combat Ranks for Prince of Persia: Warrior Within** is a beta modification (`v0.1`) that introduces a *Devil May Cry*-inspired dynamic Style Rank system (`D` → `SSS`) for **Prince of Persia: Warrior Within** (OpenJade / Jade Studio).
+**Combat Ranks for Prince of Persia: Warrior Within** is a beta modification (`v0.2`) that introduces a *Devil May Cry*-inspired dynamic Style Rank system (`D` → `SSS`) for **Prince of Persia: Warrior Within** (OpenJade / Jade Studio).
 
 > Status: **Beta 0.1** (early release; player taunt / provocation is temporarily disabled in this build).
 
