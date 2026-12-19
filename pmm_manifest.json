@@ -1,0 +1,18 @@
+{
+  "mods": [
+    {
+      "author": "Fareinheits",
+      "description": "Introduces a dynamic Devil May Cry-inspired Style Rank system (D to SSS) to Prince of Persia: Warrior Within. Chain diverse Free-Form Fighting combos, wall attacks, and acrobatic strikes to climb the ranks-repeat moves or take damage, and your style fades away.",
+      "file": "Fareinheits Style Ranks.jtmod",
+      "game": "WW",
+      "id": "fareinheits-style-ranks",
+      "name": "Combat Ranks for Prince of Persia - BETA!",
+      "sha256": "5705a8aaee483be240cfb7e98fabc94327f3edbec57834fd6ccd9b72d84f78ac",
+      "size": 7493765,
+      "targets": "both",
+      "type": "mod",
+      "version": "0.1"
+    }
+  ],
+  "schema_version": 1
+}
